@@ -16,6 +16,13 @@ I'm a passionate Full-Stack & AI developer from India 🇮🇳
   <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,tailwind,python,flask,cs,git,github,vercel" alt="Tech Stack" />
 </p>
 
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yd499398-dot&theme=tokyonight&hide_border=true" alt="Yash's GitHub Streak" />
-</p>
+<table>
+  <tr>
+    <td>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=yd499398-dot&theme=tokyonight&hide_border=true" alt="Yash's GitHub Streak" />
+    </td>
+    <td>
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yd499398-dot&theme=tokyonight" alt="Yash's GitHub Stats" />
+    </td>
+  </tr>
+</table>
