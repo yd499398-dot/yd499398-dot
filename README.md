@@ -15,14 +15,13 @@ I'm a passionate Full-Stack & AI developer from India 🇮🇳
 <p align="left">
   <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,tailwind,python,flask,cs,git,github,vercel" alt="Tech Stack" />
 </p>
-
-<table>
+  <table>
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=yd499398-dot&show_icons=true&theme=tokyonight&hide_border=true" alt="Yash's GitHub stats" />
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=yd499398-dot&theme=tokyonight&hide_border=true" alt="Yash's GitHub Streak" />
     </td>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yd499398-dot&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yd499398-dot&theme=tokyonight" alt="Most Used Languages" />
     </td>
   </tr>
 </table>
